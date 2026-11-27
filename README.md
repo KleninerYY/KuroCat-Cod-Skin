@@ -22,7 +22,11 @@ Ghost 会跟着你打字、够鼠标，被拎起时也有动作。睡熟 10 秒�
 
 ## Preview · 动图
 
-![YN comes over to knead and nap · 小白猫踩奶陪睡](kitten-kneading.gif)
+| Fast typing makes Ghost grumpy · 打字打到生气 | Picked up and shaken · 被拎起来晃 |
+| --- | --- |
+| <img src="rapid-typing.gif" width="310" alt="Ghost types quickly and gets grumpy · Ghost 连续打字后生气"> | <img src="picked-up-and-shaken.gif" width="310" alt="Ghost dangles with the keyboard and mouse · Ghost 抱着键盘和鼠标摇晃"> |
+| **Cursor follow and tail dodge · 转头跟随和躲尾巴** | **YN kneads and naps · 小白猫踩奶陪睡** |
+| <img src="cursor-and-tail.gif" width="310" alt="Ghost watches the cursor and dodges with his tail · Ghost 转头看光标，尾巴躲开"> | <img src="kitten-kneading.gif" width="310" alt="YN comes over to knead and nap · 小白猫踩奶陪睡"> |
 
 [Flash of inspiration · 灵机一动](idea.gif)
 
