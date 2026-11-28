@@ -65,7 +65,6 @@
 
 - 感谢小红书画师 **二哈拆迁队大队长** 和 **梦想是睡到自然醒** 授权使用 Ghost 与 König 的角色形象。
 - 感谢 **Alba浅浅** 的 Windows 版参考，以及 **chanke17** 开源 KuroCat。[Alba浅浅的 Windows 版本][alba] · [KuroCat 原项目][upstream]
-- 已经使用 KuroCat 的朋友，也可以使用 [Ghost 纯皮肤版][ghost-skin]。
 
 这是免费分享的非官方同人项目，角色形象仅供非商用。
 
@@ -81,4 +80,3 @@
 [idea]: https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/idea.gif
 [alba]: https://github.com/Alba0567/Ghost-cat-desktop/releases/latest
 [upstream]: https://github.com/chanke17/KuroCat
-[ghost-skin]: https://github.com/KleninerYY/Cod-Ghost-KuroCat-Skin
