@@ -2,6 +2,8 @@
 
 An unofficial Call of Duty desktop pet for macOS, based on KuroCat.
 
+[**Download CODCat · Mac 版下载**][macos] · [**Skin packs**](#character-skins) · [**干员皮肤下载**](#干员皮肤)
+
 ## English
 
 [**Download CODCat for macOS**][macos] · macOS 11+ · Apple Silicon and Intel · [Release notes][releases]
