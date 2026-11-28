@@ -19,6 +19,10 @@
 | --- | --- | --- |
 | Ghost | macOS、Windows | 随桌宠安装包提供 |
 | König | macOS | [**下载 König 皮肤包**][konig]，需 CODCat v1.1.0 或更新版本 |
+| Keegan | — | 还在开发中 |
+| Krueger | — | 还在开发中 |
+| Zimo | — | 还在开发中 |
+| Nikto | — | 还在开发中 |
 
 新干员的独立皮肤也会放在这个区块。
 
