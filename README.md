@@ -51,6 +51,16 @@
 
 [Ghost 灵机一动][idea]
 
+### König 动图预览
+
+以下为 macOS 版的动作预览。
+
+| 摸头冒出小花和爱心 | 抬头立耳，还会递饼干 |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif" width="310" alt="摸头时 König 摇尾巴并冒出小花和爱心"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif" width="310" alt="König 抬头立耳、用爪拨耳朵并递出饼干"></a> |
+| **闲下来偷偷啃饼干** | **YN 团睡，König 睁眼摇尾** |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-snack.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-snack.gif" width="310" alt="König 左右张望后拿起饼干偷吃"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-with-yn.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-with-yn.gif" width="310" alt="小白猫 YN 跑来陪睡，König 睁眼看一眼再摇尾巴"></a> |
+
 ## 致谢
 
 - 感谢小红书画师 **二哈拆迁队大队长** 和 **梦想是睡到自然醒** 授权使用 Ghost 与 König 的角色形象。
