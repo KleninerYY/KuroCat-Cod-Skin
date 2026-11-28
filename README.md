@@ -71,7 +71,7 @@
 
 [macos]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-macOS-universal.zip
 [windows]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-Windows-x64.zip
-[konig]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/download/v1.1.0/Konig.codcatskin
+[konig]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Konig.codcatskin
 [releases]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases
 [apple]: https://support.apple.com/zh-cn/102445
 [typing]: https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/rapid-typing.gif
