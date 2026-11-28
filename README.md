@@ -11,20 +11,20 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
-两版都内置 Ghost 和陪睡小白猫 YN。[查看版本记录][releases]
+两版都内置 Ghost 和陪睡小白猫 YN。Windows 安装包已内置 **König**，直接切换即可。Mac 用户需要另外下载 **König 皮肤包**。[查看版本记录][releases]
 
 ## 干员皮肤
 
 | 干员 | 支持平台 | 获取方式 |
 | --- | --- | --- |
 | Ghost | macOS、Windows | 随桌宠安装包提供 |
-| König | macOS | [**下载 König 皮肤包**][konig]，需 CODCat v1.1.0 或更新版本 |
+| König | macOS、Windows | **Windows** 随主程序内置。**Mac** 需另行[下载 König 皮肤包][konig]，并使用 CODCat v1.1.0 或更新版本 |
 | Keegan | — | 还在开发中 |
 | Krueger | — | 还在开发中 |
 | Zimo | — | 还在开发中 |
 | Nikto | — | 还在开发中 |
 
-新干员的独立皮肤也会放在这个区块。
+后续干员皮肤的获取方式和支持平台也会在这里更新。
 
 ## 安装方法
 
@@ -36,7 +36,8 @@
 
 ### Windows
 
-解压安装包后双击 `CODCat.exe`。右键点击桌宠，或点击任务栏右下角的托盘图标，就能打开设置。
+1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König**。
+2. **Windows 每次更新皮肤都需要更新整个程序。** 重新下载最新版 Windows ZIP，退出托盘里的旧版 CODCat，再解压并替换旧的 `CODCat.exe`。Windows 版是便携版，直接运行新文件即可。
 
 ## 动图预览
 
@@ -59,7 +60,7 @@
 这是免费分享的非官方同人项目，角色形象仅供非商用。
 
 [macos]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-macOS-universal.zip
-[windows]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/download/v1.1.0/CODCat-Windows-x64.zip
+[windows]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-Windows-x64.zip
 [konig]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/download/v1.1.0/Konig.codcatskin
 [releases]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases
 [apple]: https://support.apple.com/zh-cn/102445
