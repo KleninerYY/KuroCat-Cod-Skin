@@ -13,11 +13,11 @@ An unofficial Call of Duty desktop pet for macOS, based on KuroCat.
 | Character | How to get it |
 | --- | --- |
 | Ghost | Included with CODCat |
-| König | Coming as a separate skin pack |
+| König | [**Download König skin pack**][konig] · CODCat v1.1.0+ |
 
 Ghost follows your keyboard and mouse, reacts when picked up, and falls asleep. After 10 seconds of sleep, YN comes over to knead and curl up beside him.
 
-Unzip the download, move `CODCat.app` to Applications, and open it. When a skin pack becomes available, update CODCat and double-click its `.codcatskin` file to import it.
+Unzip the download, move `CODCat.app` to Applications, and open it. Open the latest CODCat once, then double-click the `.codcatskin` file to import it. Switch characters under **Character Skins** in the CODCat menu.
 
 For system-wide typing reactions, allow CODCat in **Privacy & Security → Input Monitoring**. [Apple’s guide to opening community builds](https://support.apple.com/en-us/102445)
 
@@ -34,11 +34,11 @@ Upgrading from GhostCat AI? Quit it before opening CODCat. You can then move the
 | 干员 | 获取方式 |
 | --- | --- |
 | Ghost | CODCat 内置 |
-| König | 独立皮肤包即将发布 |
+| König | [**下载 König 独立皮肤包**][konig] · 需要 CODCat v1.1.0 或更新版本 |
 
 Ghost 会跟着你打字、够鼠标，被拎起时也有动作。睡熟 10 秒后，小白猫 YN 会跑过来踩奶，再贴着它团睡。
 
-解压后将 `CODCat.app` 拖入「应用程序」并打开。独立皮肤发布后，先更新 CODCat，再双击 `.codcatskin` 文件即可导入。
+解压后将 `CODCat.app` 拖入「应用程序」并打开。打开最新版 CODCat 后，双击 `.codcatskin` 文件即可导入。在菜单栏的 CODCat 菜单中打开「猫咪皮肤」可以切换干员。
 
 要开启全局打字跟随，请在「隐私与安全性 → 输入监控」中允许 CODCat。[Apple 的 Mac 应用打开指南](https://support.apple.com/zh-cn/102445)
 
@@ -59,12 +59,14 @@ Ghost 会跟着你打字、够鼠标，被拎起时也有动作。睡熟 10 秒�
 ## Credits · 致谢
 
 Ghost character artwork · 二哈拆迁队大队长（小红书）  
+König character artwork · 梦想是睡到自然醒（小红书）  
 [Upstream KuroCat by chanke17 · 上游项目](https://github.com/chanke17/KuroCat) · [Windows version by Alba浅浅 · Windows 版](https://github.com/Alba0567/Ghost-cat-desktop/releases/latest) · [KuroCat skin-only edition · 纯皮肤版](https://github.com/KleninerYY/Cod-Ghost-KuroCat-Skin)
 
 Free fan project. Character artwork is for non-commercial use.  
 同人桌宠免费分享，角色形象仅供非商用。
 
 [macos]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/CODCat-macOS-universal.zip
+[konig]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/download/v1.1.0/Konig.codcatskin
 [releases]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases
 [typing]: https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/rapid-typing.gif
 [lift]: https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/picked-up-and-shaken.gif
