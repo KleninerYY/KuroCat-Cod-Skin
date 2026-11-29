@@ -11,7 +11,7 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
-两版都内置 Ghost 和陪睡小白猫 YN。Windows 安装包已内置 **König**，直接切换即可。Mac 用户需要另外下载 **König 皮肤包**。[查看版本记录][releases]
+两版都内置 Ghost 和陪睡小白猫 YN。Windows 安装包已内置 **König**，直接切换即可。Mac 用户可单独下载 **König** 和 **Krueger** 皮肤包。[查看版本记录][releases]
 
 ## 干员皮肤
 
@@ -20,7 +20,7 @@
 | Ghost | macOS、Windows | 随桌宠安装包提供 |
 | König | macOS、Windows | **Windows** 随主程序内置。**Mac** 需另行[下载 König 皮肤包][konig]，并使用 CODCat v1.1.0 或更新版本 |
 | Keegan | — | 还在开发中 |
-| Krueger | — | 还在开发中 |
+| Krueger（酷狗） | macOS | [**下载 Krueger 皮肤包**][krueger]，需使用 CODCat v1.1.6 或更新版本 |
 | Zimo | — | 还在开发中 |
 | Nikto | — | 还在开发中 |
 
@@ -80,3 +80,4 @@
 [idea]: https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/idea.gif
 [alba]: https://github.com/Alba0567/Ghost-cat-desktop/releases/latest
 [upstream]: https://github.com/chanke17/KuroCat
+[krueger]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Krueger.codcatskin
