@@ -11,7 +11,7 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
-两版都内置 Ghost 和陪睡小白猫 YN。Windows 安装包已内置 **König**，直接切换即可。Mac 用户可单独下载 **König** 和 **Krueger** 皮肤包。[查看版本记录][releases]
+两版都内置 Ghost 和陪睡小白猫 YN。Windows v1.1.7 已内置 **König** 和 **Krueger（酷狗）**，直接切换即可。Mac 用户可单独下载 **König** 和 **Krueger** 皮肤包。[查看版本记录][releases]
 
 ## 干员皮肤
 
@@ -20,7 +20,7 @@
 | Ghost | macOS、Windows | 随桌宠安装包提供 |
 | König | macOS、Windows | **Windows** 随主程序内置。**Mac** 需另行[下载 König 皮肤包][konig]，并使用 CODCat v1.1.0 或更新版本 |
 | Keegan | — | 还在开发中 |
-| Krueger（酷狗） | macOS | [**下载 Krueger 皮肤包**][krueger]，需使用 CODCat v1.1.6 或更新版本 |
+| Krueger（酷狗） | macOS、Windows | **Windows** v1.1.7 直接内置。**Mac** 需另行[下载 Krueger 皮肤包][krueger]，并使用 CODCat v1.1.6 或更新版本 |
 | Zimo | — | 还在开发中 |
 | Nikto | — | 还在开发中 |
 
@@ -36,7 +36,7 @@
 
 ### Windows
 
-1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König**。
+1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König** 或 **Krueger**。
 2. **Windows 每次更新皮肤都需要更新整个程序。** 重新下载最新版 Windows ZIP，退出托盘里的旧版 CODCat，再解压并替换旧的 `CODCat.exe`。Windows 版是便携版，直接运行新文件即可。
 
 ## 动图预览
