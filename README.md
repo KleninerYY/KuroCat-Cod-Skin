@@ -11,6 +11,8 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
+**v1.1.11 换肤叫声修正**　Ghost 用参考录音，Krueger 用柔和蛇声，König 用小狗呜咽。
+
 **v1.1.10 雪豹 Keegan 上线**　Keegan 可切换深色、显示眼睛和雪地白色三种镜片。Ghost、König、Krueger 和 Keegan 两两切换时，会先互相打招呼再接班。
 
 两版都内置 Ghost 和陪睡小白猫 YN。Windows 内置 **König**、**Krueger（酷狗）** 和 **Keegan**。Mac 用户可单独下载这三个角色的皮肤包。[查看版本记录][releases]
