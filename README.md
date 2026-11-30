@@ -11,9 +11,9 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
-**v1.1.9 换肤过场**　Ghost、König 和 Krueger 两两切换会先打招呼再接班。Mac 版请更新主程序，已有皮肤可以继续用。
+**v1.1.10 雪豹 Keegan 上线**　Keegan 可切换深色、显示眼睛和雪地白色三种镜片。Ghost、König、Krueger 和 Keegan 两两切换时，会先互相打招呼再接班。
 
-两版都内置 Ghost 和陪睡小白猫 YN。Windows v1.1.7 已内置 **König** 和 **Krueger（酷狗）**，直接切换即可。Mac 用户可单独下载 **König** 和 **Krueger** 皮肤包。[查看版本记录][releases]
+两版都内置 Ghost 和陪睡小白猫 YN。Windows 内置 **König**、**Krueger（酷狗）** 和 **Keegan**。Mac 用户可单独下载这三个角色的皮肤包。[查看版本记录][releases]
 
 ## 干员皮肤
 
@@ -21,7 +21,7 @@
 | --- | --- | --- |
 | Ghost | macOS、Windows | 随桌宠安装包提供 |
 | König | macOS、Windows | **Windows** 随主程序内置。**Mac** 需另行[下载 König 皮肤包][konig]，并使用 CODCat v1.1.0 或更新版本 |
-| Keegan | — | 还在开发中 |
+| Keegan | macOS、Windows | **Windows** v1.1.10 起内置。**Mac** 请更新主程序并[下载 Keegan 皮肤包][keegan] |
 | Krueger（酷狗） | macOS、Windows | **Windows** v1.1.7 直接内置。**Mac** 需另行[下载 Krueger 皮肤包][krueger]，并使用 CODCat v1.1.6 或更新版本 |
 | Zimo | — | 还在开发中 |
 | Nikto | — | 还在开发中 |
@@ -38,7 +38,7 @@
 
 ### Windows
 
-1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König** 或 **Krueger**。
+1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König**、**Krueger** 或 **Keegan**。
 2. **Windows 每次更新皮肤都需要更新整个程序。** 重新下载最新版 Windows ZIP，退出托盘里的旧版 CODCat，再解压并替换旧的 `CODCat.exe`。Windows 版是便携版，直接运行新文件即可。
 
 ## 动图预览
@@ -83,3 +83,4 @@
 [alba]: https://github.com/Alba0567/Ghost-cat-desktop/releases/latest
 [upstream]: https://github.com/chanke17/KuroCat
 [krueger]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Krueger.codcatskin
+[keegan]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Keegan.codcatskin
