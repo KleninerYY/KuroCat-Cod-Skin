@@ -11,6 +11,8 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
+**v1.1.9 换肤过场**　Ghost、König 和 Krueger 两两切换会先打招呼再接班。Mac 版请更新主程序，已有皮肤可以继续用。
+
 两版都内置 Ghost 和陪睡小白猫 YN。Windows v1.1.7 已内置 **König** 和 **Krueger（酷狗）**，直接切换即可。Mac 用户可单独下载 **König** 和 **Krueger** 皮肤包。[查看版本记录][releases]
 
 ## 干员皮肤
