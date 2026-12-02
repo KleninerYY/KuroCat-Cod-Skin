@@ -47,6 +47,8 @@
 
 ## 动图预览
 
+### Ghost 动图预览
+
 | 快速打字，Ghost 会生气 | 被拎起时，Ghost 抱着键盘和鼠标 |
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/rapid-typing.gif" width="310" alt="Ghost 连续打字后生气"> | <img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/picked-up-and-shaken.gif" width="310" alt="Ghost 抱着键盘和鼠标摇晃"> |
@@ -57,6 +59,18 @@
 
 [Ghost 灵机一动][idea]
 
+### Krueger 动图预览
+
+| 打字累了就趴一会 | 给防护服贴十字胶布 |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-typing-and-rest.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-typing-and-rest.gif" width="310" alt="Krueger 打字后趴在键盘旁休息"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-cross-patch.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/krueger-cross-patch.gif" width="310" alt="Krueger 给防护服贴上十字胶布"></a> |
+
+### Keegan 动图预览
+
+| 护目镜起雾，抬爪擦掉 | 把尾巴绕过来暖爪 |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-goggle-wipe.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-goggle-wipe.gif" width="310" alt="Keegan 抬爪擦掉护目镜上的雾气"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-tail-warmth.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/keegan-tail-warmth.gif" width="310" alt="Keegan 抬起前爪，把毛茸茸的尾巴绕到脚下取暖"></a> |
+
 ### König 动图预览
 
 以下为 macOS 版的动作预览。
@@ -66,6 +80,12 @@
 | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-petting.gif" width="310" alt="摸头时 König 摇尾巴并冒出小花和爱心"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-ears-and-biscuit.gif" width="310" alt="König 抬头立耳、用爪拨耳朵并递出饼干"></a> |
 | **闲下来偷偷啃饼干** | **YN 团睡，König 睁眼摇尾** |
 | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-snack.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-snack.gif" width="310" alt="König 左右张望后拿起饼干偷吃"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-with-yn.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/konig-with-yn.gif" width="310" alt="小白猫 YN 跑来陪睡，König 睁眼看一眼再摇尾巴"></a> |
+
+### Nikto 动图预览
+
+| 头顶积雪，抖一抖 | 蜂蜜粘住了熊掌 |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-shakes-off-snow.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-shakes-off-snow.gif" width="310" alt="Nikto 头顶落雪后摇头把雪抖掉"></a> | <a href="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-honey.gif"><img src="https://raw.githubusercontent.com/KleninerYY/KuroCat-Cod-Skin/main/previews/nikto-honey.gif" width="310" alt="Nikto 吃蜂蜜时掌边拉出金色蜂蜜丝"></a> |
 
 ## 致谢
 
