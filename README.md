@@ -11,11 +11,13 @@
 | macOS | [**下载 Mac 版**][macos] | macOS 11 或更新版本，支持 Apple Silicon 和 Intel |
 | Windows | [**下载 Windows 版**][windows] | Windows 10 / 11，x64 |
 
+**v1.1.15 Nikto 上线**　原画小熊会喝伏特加、抖雪、展示肉垫和吃蜂蜜，也会和 YN 一起睡觉。五只桌宠都支持换肤打招呼，右键「角色对话」可以关闭气泡。
+
 **v1.1.11 换肤叫声修正**　Ghost 用参考录音，Krueger 用柔和蛇声，König 用小狗呜咽。
 
 **v1.1.10 雪豹 Keegan 上线**　Keegan 可切换深色、显示眼睛和雪地白色三种镜片。Ghost、König、Krueger 和 Keegan 两两切换时，会先互相打招呼再接班。
 
-两版都内置 Ghost 和陪睡小白猫 YN。Windows 内置 **König**、**Krueger（酷狗）** 和 **Keegan**。Mac 用户可单独下载这三个角色的皮肤包。[查看版本记录][releases]
+两版都内置 Ghost 和陪睡小白猫 YN。最新版 Windows 内置 **König**、**Krueger（酷狗）**、**Keegan** 和 **Nikto**。Mac 用户可单独下载这四个角色的皮肤包。[查看版本记录][releases]
 
 ## 干员皮肤
 
@@ -26,7 +28,7 @@
 | Keegan | macOS、Windows | **Windows** v1.1.10 起内置。**Mac** 请更新主程序并[下载 Keegan 皮肤包][keegan] |
 | Krueger（酷狗） | macOS、Windows | **Windows** v1.1.7 直接内置。**Mac** 需另行[下载 Krueger 皮肤包][krueger]，并使用 CODCat v1.1.6 或更新版本 |
 | Zimo | — | 还在开发中 |
-| Nikto | — | 还在开发中 |
+| Nikto | macOS、Windows | **Windows** v1.1.15 起内置。**Mac** 请更新至 v1.1.15 并[下载 Nikto 皮肤包][nikto] |
 
 后续干员皮肤的获取方式和支持平台也会在这里更新。
 
@@ -40,7 +42,7 @@
 
 ### Windows
 
-1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König**、**Krueger** 或 **Keegan**。
+1. 解压 Windows ZIP，双击 `CODCat.exe`。右键桌宠或点击托盘图标，在「猫咪皮肤」中选择 **König**、**Krueger**、**Keegan** 或 **Nikto**。
 2. **Windows 每次更新皮肤都需要更新整个程序。** 重新下载最新版 Windows ZIP，退出托盘里的旧版 CODCat，再解压并替换旧的 `CODCat.exe`。Windows 版是便携版，直接运行新文件即可。
 
 ## 动图预览
@@ -68,6 +70,7 @@
 ## 致谢
 
 - 感谢小红书画师 **二哈拆迁队大队长** 和 **梦想是睡到自然醒** 授权使用 Ghost 与 König 的角色形象。
+- 感谢小红书画师 **洗涡轮去了** 授权使用 Nikto 的小熊形象。
 - 感谢 **Alba浅浅** 的 Windows 版参考，以及 **chanke17** 开源 KuroCat。[Alba浅浅的 Windows 版本][alba] · [KuroCat 原项目][upstream]
 
 这是免费分享的非官方同人项目，角色形象仅供非商用。
@@ -86,3 +89,4 @@
 [upstream]: https://github.com/chanke17/KuroCat
 [krueger]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Krueger.codcatskin
 [keegan]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Keegan.codcatskin
+[nikto]: https://github.com/KleninerYY/KuroCat-Cod-Skin/releases/latest/download/Nikto.codcatskin
